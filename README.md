@@ -37,7 +37,9 @@ Run:
 python part-B_solution.py
 ```
 
-The first section compares the LLM sentiment labels with the reference labels and reports accuracy. The sample achieves **50.00% accuracy** (2 of 4 labels match). The “Works fine but the battery died in a week” review is borderline because it contains both positive and negative evidence; its reference label is mixed, while the model predicts positive. “It's okay, nothing special” may also be interpreted as neutral or mildly negative, but the reference is neutral and the model predicts positive.
+The first section compares the LLM sentiment labels with the reference labels and reports accuracy. The sample achieves **50.00% accuracy** (2 of 4 labels match). The “Works fine but the battery died in a week” review is borderline because it contains both positive and negative evidence; its reference label is mixed, while the model predicts positive. 
+
+“It's okay, nothing special” may also be interpreted as neutral or mildly negative, but the reference is neutral and the model predicts positive.
 
 The second section builds a directed NetworkX graph with customer-to-product `purchased` edges, product-to-category `belongsTo` edges, and review-to-customer `Review` edges. It finds customers connected to a negative review and lists the products they purchased. In the included graph, those customers are Aman, Priya, and Neetu, and their products are Lamp, AC, and Dryer.
 
